@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "274542667582",
+    "project_id": "citycompass-gp2",
+    "storage_bucket": "citycompass-gp2.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:274542667582:android:e3ce7788658eb18f826e6f",
+        "android_client_info": {
+          "package_name": "com.example.gp2_citycompass"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfWW1hw9i8VxDrPw4N6WMveyiFp0tADOw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:274542667582:android:205c6e4af5173dd3826e6f",
+        "android_client_info": {
+          "package_name": "com.example.login_signup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfWW1hw9i8VxDrPw4N6WMveyiFp0tADOw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
